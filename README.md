@@ -18,7 +18,7 @@ I'm Abdur Rafay, an AI Engineer based in Islamabad building reliable AI systems 
 Most AI work fails somewhere other than the prompt: in state drift across agents, in unobservable tool loops, in a blocking call that adds half a second to a phone conversation, or in the deploy that nobody automated. I work on that whole surface, not just the model call.
 
 - **Experience:** Former Member of Technical Staff at **Lythe Labs** (San Francisco); engineering background spanning six international remote roles ([timeline &amp; details](https://abdur-rafay-ar.github.io/)).
-- **Open-Source Studio:** Founder of **[Arclat](https://github.com/arclat-ai)**, building local-first developer diagnostics and security scanners for AI agent teams.
+- **Open Source:** Maintaining **[Arclat](https://github.com/arclat-ai)**, building local-first developer diagnostics and security scanners for AI agent teams.
 - **Research &amp; Education:** Undergraduate AI Researcher completing a BS in Artificial Intelligence at Bahria University (BUIC E-8).
 
 <p align="center"><img src="divider.svg" width="100%" alt="" /></p>
@@ -29,7 +29,7 @@ Most AI work fails somewhere other than the prompt: in state drift across agents
 Local-first, time-travel debugger and observability engine for multi-agent LLM systems. Records execution DAGs into SQLite (WAL mode) so developers can scrub timelines, mutate intermediate state, and fork-and-replay from any node without re-running preceding steps.  
 `Python` · `FastAPI` · `SQLite WAL` · `LangGraph`
 
-### [Relay](https://github.com/arclat-ai/relay-mcp) · [PyPI](https://pypi.org/project/relay-arclat/) `Arclat (Founder)`
+### [Relay](https://github.com/arclat-ai/relay-mcp) · [PyPI](https://pypi.org/project/relay-arclat/) `Arclat`
 Local MCP server and CLI that audits Python AI and voice-agent codebases for latency bottlenecks using an AST engine. Ranks issues by latency cost, runs a verification pass to clear false positives, and applies fixes directly inside editors and Claude Code with zero external APIs.  
 `Python` · `MCP` · `AST Analysis` · `asyncio`
 
