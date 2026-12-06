@@ -209,14 +209,8 @@ function generateLanguageCard(languages) {
     }).join('');
 
     return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top languages">
-    <defs>
-        <linearGradient id="cardGradLang" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="${THEME.bg}"/>
-            <stop offset="100%" stop-color="${THEME.bg0}"/>
-        </linearGradient>
-    </defs>
     <style>
-        .card-bg { fill: url(#cardGradLang); stroke: ${THEME.border}; stroke-width: 1.5px; }
+        .card-bg { fill: ${THEME.bg}; stroke: ${THEME.border}; stroke-width: 1.5px; }
         .header { font: 700 19px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.fg}; }
         .lang-name { font: 500 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.fg}; }
         .lang-pct { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.subtext}; }
@@ -232,55 +226,43 @@ function generateLanguageCard(languages) {
 }
 
 function generateActivityCard(stats) {
-    const width = 480;
-    const height = 210;
-    const padding = 24;
-    const gap = 16;
+    const width = 560;
+    const height = 112;
+    const padding = 20;
+    const gap = 14;
     const tileW = r((width - padding * 2 - gap * 2) / 3);
-    const tileY = 74;
-    const tileH = 108;
+    const tileY = 38;
+    const tileH = 56;
 
     const tiles = [
-        { label: 'Total', sub: 'Contributions', value: stats.totalContributions, color: THEME.orange },
-        { label: 'Current', sub: 'Day Streak', value: stats.currentStreak, color: THEME.yellow },
-        { label: 'Longest', sub: 'Day Streak', value: stats.longestStreak, color: THEME.green },
+        { label: 'Total Contributions', value: stats.totalContributions, valueColor: THEME.yellow },
+        { label: 'Current Streak', value: `${stats.currentStreak}d`, valueColor: THEME.fg },
+        { label: 'Longest Streak', value: `${stats.longestStreak}d`, valueColor: THEME.fg },
     ];
 
     const tileSvg = tiles.map((t, i) => {
         const x = r(padding + i * (tileW + gap));
-        const cx = r(tileW / 2);
-        const delay = r(0.15 + i * 0.15);
+        const delay = r(0.12 + i * 0.12);
         return `
         <g transform="translate(${x}, ${tileY})" class="tile" style="animation-delay:${delay}s">
             <rect width="${tileW}" height="${tileH}" rx="8" class="sub-card"/>
-            <rect width="${tileW}" height="3" rx="1.5" fill="${t.color}"/>
-            <text x="${cx}" y="34" class="stat-label" text-anchor="middle">${t.label}</text>
-            <text x="${cx}" y="52" class="stat-label" text-anchor="middle">${t.sub}</text>
-            <text x="${cx}" y="88" class="stat-value" text-anchor="middle" style="fill:${t.color}">${t.value}</text>
+            <text x="14" y="26" class="stat-value" style="fill:${t.valueColor}">${t.value}</text>
+            <text x="14" y="43" class="stat-label">${t.label}</text>
         </g>`;
     }).join('');
 
     return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub activity">
-    <defs>
-        <linearGradient id="cardGradAct" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="${THEME.bg}"/>
-            <stop offset="100%" stop-color="${THEME.bg0}"/>
-        </linearGradient>
-        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-            <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.35"/>
-        </filter>
-    </defs>
     <style>
-        .card-bg { fill: url(#cardGradAct); stroke: ${THEME.border}; stroke-width: 1.5px; }
-        .header { font: 700 22px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.fg}; }
-        .stat-label { font: 500 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.subtext}; }
-        .stat-value { font: 700 26px 'Segoe UI', Ubuntu, Sans-Serif; }
-        .sub-card { fill: ${THEME.bgSoft}; filter: url(#shadow); }
-        .tile { opacity: 0; animation: fadeIn 0.6s ease forwards; }
+        .card-bg { fill: #0b0d0e; stroke: ${THEME.border}; stroke-width: 1.5px; }
+        .header { font: 600 10.5px 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; fill: ${THEME.subtext}; letter-spacing: 1.4px; }
+        .stat-label { font: 500 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.subtext}; }
+        .stat-value { font: 700 19px 'Segoe UI', Ubuntu, Sans-Serif; }
+        .sub-card { fill: ${THEME.bgSoft}; stroke: #1d2021; stroke-width: 1px; }
+        .tile { opacity: 0; animation: fadeIn 0.5s ease forwards; }
         @keyframes fadeIn { to { opacity: 1; } }
     </style>
-    <rect x="0.75" y="0.75" rx="12" height="${height - 1.5}" width="${width - 1.5}" class="card-bg"/>
-    <text x="${padding}" y="42" class="header">GitHub Activity</text>
+    <rect x="0.75" y="0.75" rx="10" height="${height - 1.5}" width="${width - 1.5}" class="card-bg"/>
+    <text x="${padding}" y="25" class="header">GITHUB ACTIVITY</text>
     ${tileSvg}
 </svg>`;
 }
