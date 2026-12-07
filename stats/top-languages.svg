@@ -17,21 +17,21 @@
             <text x="20" y="11" class="lang-name">Python</text>
             <text x="296" y="11" class="lang-pct" text-anchor="end">64.6%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="191.13" height="8" rx="4" fill="#3572A5" class="bar" style="animation-delay:0.15s" />
+            <rect x="0" y="22" width="191.22" height="8" rx="4" fill="#3572A5" class="bar" style="animation-delay:0.15s" />
         </g>
         <g transform="translate(22, 108)" class="row" style="animation-delay:0.27s">
             <circle cx="6" cy="7" r="6" fill="#3178c6" />
             <text x="20" y="11" class="lang-name">TypeScript</text>
             <text x="296" y="11" class="lang-pct" text-anchor="end">16.1%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="47.54" height="8" rx="4" fill="#3178c6" class="bar" style="animation-delay:0.27s" />
+            <rect x="0" y="22" width="47.56" height="8" rx="4" fill="#3178c6" class="bar" style="animation-delay:0.27s" />
         </g>
         <g transform="translate(22, 146)" class="row" style="animation-delay:0.39s">
             <circle cx="6" cy="7" r="6" fill="#663399" />
             <text x="20" y="11" class="lang-name">CSS</text>
             <text x="296" y="11" class="lang-pct" text-anchor="end">8.1%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="23.83" height="8" rx="4" fill="#663399" class="bar" style="animation-delay:0.39s" />
+            <rect x="0" y="22" width="23.84" height="8" rx="4" fill="#663399" class="bar" style="animation-delay:0.39s" />
         </g>
         <g transform="translate(22, 184)" class="row" style="animation-delay:0.51s">
             <circle cx="6" cy="7" r="6" fill="#e34c26" />
@@ -43,8 +43,8 @@
         <g transform="translate(22, 222)" class="row" style="animation-delay:0.63s">
             <circle cx="6" cy="7" r="6" fill="#f1e05a" />
             <text x="20" y="11" class="lang-name">JavaScript</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">3.4%</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">3.3%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="9.95" height="8" rx="4" fill="#f1e05a" class="bar" style="animation-delay:0.63s" />
+            <rect x="0" y="22" width="9.83" height="8" rx="4" fill="#f1e05a" class="bar" style="animation-delay:0.63s" />
         </g>
 </svg>
