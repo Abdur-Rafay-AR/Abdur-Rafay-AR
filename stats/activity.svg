@@ -18,7 +18,7 @@
         </g>
         <g transform="translate(198, 38)" class="tile" style="animation-delay:0.24s">
             <rect width="164" height="56" rx="8" class="sub-card"/>
-            <text x="14" y="26" class="stat-value" style="fill:#ecedec">7d</text>
+            <text x="14" y="26" class="stat-value" style="fill:#ecedec">0d</text>
             <text x="14" y="43" class="stat-label">Current Streak</text>
         </g>
         <g transform="translate(376, 38)" class="tile" style="animation-delay:0.36s">
