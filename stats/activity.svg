@@ -13,7 +13,7 @@
     
         <g transform="translate(20, 38)" class="tile" style="animation-delay:0.12s">
             <rect width="164" height="56" rx="8" class="sub-card"/>
-            <text x="14" y="26" class="stat-value" style="fill:#f08a6a">3264</text>
+            <text x="14" y="26" class="stat-value" style="fill:#f08a6a">3266</text>
             <text x="14" y="43" class="stat-label">Total Contributions</text>
         </g>
         <g transform="translate(198, 38)" class="tile" style="animation-delay:0.24s">
