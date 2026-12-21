@@ -15,36 +15,36 @@
         <g transform="translate(22, 70)" class="row" style="animation-delay:0.15s">
             <circle cx="6" cy="7" r="6" fill="#3572A5" />
             <text x="20" y="11" class="lang-name">Python</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">64.2%</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">62.0%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="190.17" height="8" rx="4" fill="#3572A5" class="bar" style="animation-delay:0.15s" />
+            <rect x="0" y="22" width="183.53" height="8" rx="4" fill="#3572A5" class="bar" style="animation-delay:0.15s" />
         </g>
         <g transform="translate(22, 108)" class="row" style="animation-delay:0.27s">
             <circle cx="6" cy="7" r="6" fill="#3178c6" />
             <text x="20" y="11" class="lang-name">TypeScript</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">16.0%</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">11.8%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="47.26" height="8" rx="4" fill="#3178c6" class="bar" style="animation-delay:0.27s" />
+            <rect x="0" y="22" width="34.98" height="8" rx="4" fill="#3178c6" class="bar" style="animation-delay:0.27s" />
         </g>
         <g transform="translate(22, 146)" class="row" style="animation-delay:0.39s">
-            <circle cx="6" cy="7" r="6" fill="#e34c26" />
-            <text x="20" y="11" class="lang-name">HTML</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">8.9%</text>
+            <circle cx="6" cy="7" r="6" fill="#3D6117" />
+            <text x="20" y="11" class="lang-name">TeX</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">11.5%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="26.23" height="8" rx="4" fill="#e34c26" class="bar" style="animation-delay:0.39s" />
+            <rect x="0" y="22" width="34.13" height="8" rx="4" fill="#3D6117" class="bar" style="animation-delay:0.39s" />
         </g>
         <g transform="translate(22, 184)" class="row" style="animation-delay:0.51s">
-            <circle cx="6" cy="7" r="6" fill="#663399" />
-            <text x="20" y="11" class="lang-name">CSS</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">7.1%</text>
+            <circle cx="6" cy="7" r="6" fill="#e34c26" />
+            <text x="20" y="11" class="lang-name">HTML</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">6.6%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="21.08" height="8" rx="4" fill="#663399" class="bar" style="animation-delay:0.51s" />
+            <rect x="0" y="22" width="19.41" height="8" rx="4" fill="#e34c26" class="bar" style="animation-delay:0.51s" />
         </g>
         <g transform="translate(22, 222)" class="row" style="animation-delay:0.63s">
-            <circle cx="6" cy="7" r="6" fill="#f1e05a" />
-            <text x="20" y="11" class="lang-name">JavaScript</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">3.0%</text>
+            <circle cx="6" cy="7" r="6" fill="#663399" />
+            <text x="20" y="11" class="lang-name">CSS</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">5.3%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="8.81" height="8" rx="4" fill="#f1e05a" class="bar" style="animation-delay:0.63s" />
+            <rect x="0" y="22" width="15.6" height="8" rx="4" fill="#663399" class="bar" style="animation-delay:0.63s" />
         </g>
 </svg>
