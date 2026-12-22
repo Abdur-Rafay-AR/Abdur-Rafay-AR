@@ -17,21 +17,21 @@
             <text x="20" y="11" class="lang-name">Python</text>
             <text x="296" y="11" class="lang-pct" text-anchor="end">62.0%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="183.53" height="8" rx="4" fill="#3572A5" class="bar" style="animation-delay:0.15s" />
+            <rect x="0" y="22" width="183.47" height="8" rx="4" fill="#3572A5" class="bar" style="animation-delay:0.15s" />
         </g>
         <g transform="translate(22, 108)" class="row" style="animation-delay:0.27s">
             <circle cx="6" cy="7" r="6" fill="#3178c6" />
             <text x="20" y="11" class="lang-name">TypeScript</text>
             <text x="296" y="11" class="lang-pct" text-anchor="end">11.8%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="34.98" height="8" rx="4" fill="#3178c6" class="bar" style="animation-delay:0.27s" />
+            <rect x="0" y="22" width="34.97" height="8" rx="4" fill="#3178c6" class="bar" style="animation-delay:0.27s" />
         </g>
         <g transform="translate(22, 146)" class="row" style="animation-delay:0.39s">
             <circle cx="6" cy="7" r="6" fill="#3D6117" />
             <text x="20" y="11" class="lang-name">TeX</text>
-            <text x="296" y="11" class="lang-pct" text-anchor="end">11.5%</text>
+            <text x="296" y="11" class="lang-pct" text-anchor="end">11.6%</text>
             <rect x="0" y="22" width="296" height="8" rx="4" fill="#211815" />
-            <rect x="0" y="22" width="34.13" height="8" rx="4" fill="#3D6117" class="bar" style="animation-delay:0.39s" />
+            <rect x="0" y="22" width="34.22" height="8" rx="4" fill="#3D6117" class="bar" style="animation-delay:0.39s" />
         </g>
         <g transform="translate(22, 184)" class="row" style="animation-delay:0.51s">
             <circle cx="6" cy="7" r="6" fill="#e34c26" />
